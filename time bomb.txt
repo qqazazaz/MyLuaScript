@@ -1,2 +1,455 @@
---[[ Obfuscated with https://xenoscripts.com/lua-obfuscator ]]
-return(function(...)local a={".F>r3W45R7Rh]1dO0_I","U5Lxv5/BIGgvvfLuexk==";"UwvN2EESTKrJzFSmnzUWZK4Ikf3uqWzmSHNsSKZDX","UNDTDqJLmKJSgNDGWeJSgNAgD+JLCNDDkNDRDvVL2NDAWeqS7NDGD+z07xfJFCF==",".l^s@1";".CN";".h3u4,2`(`8*8.K0CN";"UfUurHMdpWyK=";".5E95\\";".F)^>";".[-/_jC/XN\'+jmJ82M",".F*0F%h`Q#adMu(",".YJ3!34*%0i&<","UGhVNWfxc";".5j%aG4[YrslB?#;&p4CUSd",".YHF1)F@]q",".SFcDL-B",".,&7_*","UULVIDyxvHNw=";"UNC1WSJSXND1DpzrDvVL2NDQWSqS+KJS7NDRWkVSXKJSgNDGD8JLrND7=",".XR7#3Sd";"UUNuSH3upWi==";"Uf3fw52ds5/xcHk==","UDLVqDk==",".SRmf!g%>g5hV,Gm[S\\",".X=dI[,h\"`-g2?Q/+l",".Xb[QDkP^_8-GtTtl_]";"UzgfqB0==";".Xt;3a,4EWqh`Irb","UBNup";".,&7_*heX";"UDNVX";".F<kE\'","UxhOsHF==";"UFNV8HMdGWyZsWhORWF==";".YHY\'H&G\'";".YOf.c06_tV&V;Z?",".YHF1WSt0s<SXT+T",".*6!l:h3-";".YA\"Ar-?0";"Uz3ugb3avWNeI";".[VH)_4)8t","UHLZCU3kIbrxsJIf/","UGhVsBNf45yxIHNwa";"U5NVtbMJiDhJu","UfUxvHF==","Uz3uIDLVwUNuPWF==",".","UFMduDyxu";"Uw74G";".8<I):8\\cs#8!*$M)7dZ:He2oXGWIb","UzhOi5yx4Wh5eHk==",".F)^stYHY\'H&<","UfUuG5/dcbNU=",".XR7#3S^kGJh3lLI&VEn/-B";".5eUaHSROAGlp","UHLfM",".Y(Fg8F[5@j&KqiR,Q7","Ux3fX5/dclF==","UYr2NJRUwnrniJrFtYGB=",".-4\"kT",".[n(2G4<TI#CP/oNSt0*plp";"UFNZpFNV8H3u9WF==","UB3JeH3i=","Ub9FXBRJCWNZhUgdN";".Xt;tb45cD\'","UlrWsz/mq53eGFXZDz3U=",".,hBml&Vt&P";".huuJ",".0aCr]&<";"UBLdwDyJXWyxvWr7cAi==";".h8N]DX2=+AFN@S0hZ@","UU3aelhftBi==";".[-Bq#","UFyfIHIds5/xcH9JcH3Vt","UFIWtDhsu","U53uRbi==";"UxNfIU3aelhftBi==","UUMmuWhxZHLZSH3f9","UULZODNZX5ZmeBLZqBi==","UWgfpDMxvHNw=";"UULugb/F=";".4R6r;,48mSd1nnREbf";".Sg$,m*+/%Rgbs.-";".]d";"UW9JzWIWiGIDIxZZubk==";"Uf/deHgJiDyduHLJO";".,GHPIknp4@&,_:E-^","UfLfR53Vtni==","UhF==";".YHY\'H&<";"UzynNhZf2H9ZrD9WYlk==";".[00o[+;";".Y\"f.qFX#A",".CId>o*\'sa:dXUo*";".[K:5>5e.o_";".gB-]7S%*rc,hB?%YJfjd0l","UBLdw53esHhKPAtVIlymuTUZXBNfIdLu9TF==";"UNA/WkqLZKJSgNDGD8VSaNAgD+F==","UGg52JNaNlRe7x/vmFi==";"UxLupW2WvBgJIFNevH3F=";"UGLZqWF==",".&Zp`",".g^K&$08A7)dAh1";"UFLVtW3ftUNuPWfmvl3f8";".XR7#3S%*rc,hB(","U53ZXbi==",".h]1b","U5NZtHk==";"Ub3UibXf4bXf2J9VeFi==","Uf3VsDNk=","UzyJnHNZ9WhF=",".[Tq!Vh-OKe-?b-O",".XFL=q,0`8a,X";".Xg`L\\h`@YA53(`7*6!l\'";".[dhWBXt;3a,S#ga,0V","UFNV8HMdGWyZsWhORWUqulymcbhOI";".Xg`L\\h`@YA",".gi7solB!3uSd";".l=HE/,W$",".[K:5>C4(V5lm)^Oh3-";".53Hb:Sth@u47\"",".[dhWBXt;3a,l1%QSd","Uh9upW3fw",".[K:5>g%)0S0c",".YHYisSD88","UGNDMDGm2bUJCxfJW5F==";".\"Ar:lS:(%^l%^U/h8o","UysV8Whw=","UxLu853ftf/uiWF==";".YC,S\"lY?fmhjLK^0aC\"q",".gB-]7SojQ\'SRB1>,X",".+iq8\",;F(Ok-PIlmB";".kdt=VSF`XqSr[)n";"UxfJF";"UnrnMnIWCf2drzhaLYF==",".YC,S\"lY?fmhjL.e45.uI4[nf@4@`";"UBMxtbhOg",".F7d\'4Sth@u47\"",".CPn8VF<k[Flohg!",".lBj3f&L)";".XR7#3S%0loh8D<","UdgBVnGUidLkVnGUi";"Uf3evDNqpWyJX";".[dhWBXt;3a,SBZb-?b-O","UU2itWfuRhR5+nrJs";"UJ2vqfs5ZWNsqJNfU",".YJ3!-l=Jt",".XXkEth6m]6h`Iq","UHhZIb0==",".[0Nc(4*\\Pph3-",".*aU^L";"UU3aelhftxMfv";"UGhVNWUxvBLfR53ucHk==","Uz3feH/x7";".l=m\\6",".CpGibY)7\"ch,SVd";".[K:5>YHY\'H&G\'";".[K:5>",".,/ZoMF!Lg,Y\\AoK",".*8PmQ[Lq5[X#(F\\&<","Uf/5uWhOdHLWc";".9\\jqVSFc/",".5eUYoS^k7NSd","UNDyWeJSgNCMWkqSvKJSiNDTWSqSvK4RD+qLmNCQD1VLCKJSgNDGD15LKNCQD1JStCF==","UxNVIb3ZqFLV8W0==",".F5L<";"UFLZRbMmeDN8=",".d*WA?2n`rfY7.9a5Vj";".a6bVbG57LV)7d6<<!&1))7dW-8!?_=8<iKeKo[iq3G*N18)4n%8<iQTKo[i$s,fY";".SNW6n5,Z?",".,pQ]n47/";"UxyeRH/f9WF==","UGNWLBNfI",".4g->R+e:\"=d9r@Gl%_","UH2a+z2azDMJ2nLu4b0==",".S^0Hh,09#.4oN/8XL",".,Q\"hh2p,!>&LJQXmB";"UFNavB/J2WyJRWhO9DhOIBi==","UFyfIHIWcH3ac5i==",".F<qfRSd","UUMmuWhxhDhasWF==","UysVgDi==";"UUNJeH3U=","Uh0==";"Uz3uIDLVwxhOeDLauW0==";".d5?,4h3e3aXf<*]0kU";".u8","Uf3uqWhdcHhdybhOIWyd/5h9kxydtHMKP","UNDQD85LKNCkkCJSgNDHD+qL4NCQWe49kCtrD+qLZNA/WSqSaKJS+NDGWkqSgNCHWSk==","UxNfIFNevH3xtWhw=";".F)^sGSt0+q,PX\'1SFg4O,?$Fi,0l;@Stj";".S!LT!";".2n\',7YM64:2--/%-(K",".5j@NG,Sd\'^&KI@u","UULZODNZX50==",".*a0h_,hmH2","UzrKMBNVUWIfRbgvFzLD=";".5e.o_",".CPnNG58d5HSn"}for z,k in ipairs({{1,200},{1,106},{107;200}})do while k[1]<k[2]do a[k[1]],a[k[2]],k[1],k[2]=a[k[2]],a[k[1]],k[1]+1,k[2]-1 end end local function z(z)return a[z+3666]end do local z=string.sub local k={["3"]=42;["\\"]=55,h=35,[">"]=81;Q=8;p=63;_=71;n=11;e=68,["&"]=36;Z=64,["*"]=25;N=78,S=32;J=56;["\'"]=67,U=6,O=83;["="]=19,f=79,["."]=61,["`"]=41,["]"]=14,P=7;j=40;["["]=27;["6"]=70,E=15,[";"]=5;["7"]=80;X=23,["-"]=38,I=9,A=1,["8"]=69;T=12,d=39;i=73,V=65,g=24,["2"]=17,q=44;["\""]=29;K=10,R=50,a=72,M=2;["$"]=43,[")"]=53;["("]=3,u=13,G=59,Y=21;["4"]=31,r=45,l=33,["?"]=4,[":"]=52,["0"]=34,["+"]=16,[","]=37,["5"]=26;L=66;F=22;H=57,t=51;c=60,["!"]=77,["%"]=46,C=28,o=47,["/"]=84;["#"]=76,W=62,s=58;["^"]=48,D=49,["@"]=82;["<"]=54,m=20;["1"]=0;k=18,b=74;["9"]=30,B=75}local H=type local D=table.insert local p=a local d={U=20,n=12;B=28,P=58;V=61;J=13;E=59;["5"]=29;z=18;e=33;j=62;q=45;["8"]=44,["1"]=43,["7"]=40,O=57,T=15;i=48,I=52,["0"]=0,["4"]=2,o=63;p=46,D=24,C=10;R=35;["6"]=60,x=17,["9"]=36,M=55,b=26,t=50;A=11,G=19;["2"]=4,g=39;y=23;["3"]=6,["/"]=7;c=47;F=16,d=9,S=34,a=49;X=51;N=54,k=32,u=37,["+"]=42,W=25,f=21,r=3;H=27;Q=31;L=38;Z=5,K=8,Y=14,w=56,v=41,m=1;h=22;l=30,s=53}local u=string.char local W=math.floor local B=string.len local Q=table.concat for a=1,#p,1 do local m=p[a]if H(m)=="string"then local H=z(m,1,1)if H=="U"then m=z(m,2)local k=B(m)local H={}local R=1 local y=0 local F=0 while R<=k do local a=z(m,R,R)local p=d[a]if p then y=y+p*(64^((3-F)))F=F+1 if F==4 then F=0 local a=W(y/65536)local z=W((y%65536)/256)local k=y%256 D(H,u(a,z,k))y=0 end elseif a=="="then D(H,u(W(y/65536)))if R>=k or z(m,R+1,R+1)~="="then D(H,u(W((y%65536)/256)))end break end R=R+1 end p[a]=Q(H)elseif H=="."then m=z(m,2)local H=B(m)local d={}local R=1 while R<=H do local a=(H-R)+1 local p=a>=5 and 5 or a local B=0 local Q=p>1 for a=0,4,1 do local H if a<p then local D=z(m,R+a,R+a)H=k[D]if not H then Q=false break end else H=84 end B=B*85+H end if Q then local a=W(B/16777216)%256 local z=W(B/65536)%256 local k=W(B/256)%256 local H=B%256 if p==5 then D(d,u(a,z,k,H))elseif p==4 then D(d,u(a,z,k))elseif p==3 then D(d,u(a,z))elseif p==2 then D(d,u(a))end end R=R+p end p[a]=Q(d)end end end end return(function(H,D,d,p,W,u,a,P,M,R,x,e,m,k,E,y,G,v,F,N,Z,b,B,Q)G,v,Q,m,b,k,B,e,P,R,M,E,x,Z,F,N,y=function(a)Q[a]=Q[a]-1 if Q[a]==0 then Q[a],B[a]=nil,nil end end,function(a,z)local H=y(z)local D=function()return k(a,{},z,H)end return D end,{},function()R=1+R Q[R]=1 return R end,function(a,z)local H=y(z)local D=function(D)return k(a,{D},z,H)end return D end,function(k,D,p,d)local C,r,q,Q,S,X,J,i,j,y,R,O,w,o,P,K,s,l,F,g,U,W,T,f,h,c,n while k do if k<9043378 then if k<4718919 then if k<2259163 then if 1263695>k then if 668916>k then if k>318932 then if 433987>k then k=W and 12743230 or 7528808 elseif 514924>k then W=z(-3483)k=a[W]W=k()O,k,l=z(-3563),z(-3484),z(-3471)B[p[5]]=W j=z(-3484)w=a[j]j=z(-3503)C=w[j]s=a[l]l=z(-3503)j=s[l]h=f[O]O,i=z(-3575),z(-3563)l=h[O]O=z(-3470)h=g[O]T=f[i]i=z(-3554)O=T[i]s={j(l,h,O)}w=C(g,H(s))y[k]=w k=11831863 elseif 563425>k then C,k=w,j k=4743074 else o,P=k,R k=R and 2363408 or 14889825 end else if 114564>k then k=W and 10221518 or 15245113 elseif k<201217 then f,g=o(U,f)k=f and 6549972 or 1520584 elseif k<238427 then k,o,U=1403140,nil,nil else Q=m()U=z(-3526)B[Q]=D[1]P=z(-3637)F=B[Q]y=F[P]o=a[U]U=z(-3637)P=o[U]o=z(-3516)F=P[o]R=y==F k,W=R and 13320180 or 15514923,R end end else if k<1000674 then if k<751135 then k,W=S,q k=16187609 elseif 866673>k then Q=z(-3607)k=B[p[1]]F=z(-3620)F=k[F]W={F(k,Q)}k,W=a[z(-3626)],{H(W)}elseif 970934>k then R,Q=z(-3494),D[1]W=a[R]U,R=40,z(-3503)k=W[R]y=B[p[1]]R,F=z(-3579),z(-3467)W=k(R,y)R,o=W,0 y=a[F]P,F=0,z(-3503)W=y[F]F,k=.9,z(-3561)y=W(F,P,o,U)P=0 R[k]=y F=z(-3467)y=a[F]F,k,o=z(-3503),z(-3563),0 W=y[F]F=.05 y=W(F,P,o,Q)P,o=40,65 R[k]=y k,F=z(-3629),z(-3524)y=a[F]F=z(-3589)W=y[F]F,U=20,235 y=W(F,P,o)g=0 R[k]=y W,k=0,z(-3655)R[k]=W y=z(-3494)W=a[y]y=z(-3503)k=W[y]y=z(-3552)W=k(y,R)k,o,P=z(-3522),10,z(-3514)F=a[P]P=z(-3503)y=F[P]P=0 F=y(P,o)W[k]=F P,y=z(-3524),z(-3494)W=a[y]y=z(-3503)k=W[y]y=z(-3506)W=k(y,R)F=a[P]o,P,k,y=175,z(-3589),z(-3469),W W=F[P]P=90 F=W(P,o,U)y[k]=F W,k=1,z(-3616)y[k]=W F=z(-3494)W=a[F]F=z(-3503)k=W[F]o,F=z(-3467),z(-3537)W=k(F,R)F,k=W,z(-3561)P=a[o]o,J,f,U,C=z(-3503),28,0,32,28 W=P[o]o=0 P=W(o,U,f,J)U,o=10,z(-3467)F[k]=P k,f=z(-3563),.5 P=a[o]J,o=-14,z(-3503)W=P[o]o=0 P=W(o,U,f,J)F[k]=P o,k=z(-3524),z(-3629)P=a[o]f,U,o=130,85,z(-3589)W=P[o]o=35 P=W(o,U,f)F[k]=P o,W,k=z(-3524),z(-3475),z(-3601)F[k]=W k,U=z(-3602),1 P=a[o]o=z(-3503)W=P[o]o,f=1,1 P=W(o,U,f)y=nil F[k]=P U=z(-3526)o=a[U]U=z(-3527)P=o[U]o=z(-3594)W=P[o]k,P,f=z(-3527),z(-3494),8 F[k]=W k,W=z(-3664),18 F[k]=W W=a[P]P,U=z(-3503),z(-3514)k=W[P]P=z(-3552)W=k(P,F)o=a[U]k,U=z(-3522),z(-3503)P=o[U]U=0 o=P(U,f)J,P=48,z(-3494)W[k]=o W=a[P]P=z(-3503)k=W[P]P,f=z(-3635),z(-3467)W=k(P,R)P=m()B[P]=W k=B[P]W=z(-3561)U=a[f]f=z(-3503)o=U[f]f=0 U=o(f,J,g,C)f=z(-3467)k[W]=U k=B[P]W,g=z(-3563),.5 U=a[f]C,J,f=-14,46,z(-3503)o=U[f]f=0 U=o(f,J,g,C)k[W]=U W,f,J,g=z(-3629),z(-3524),28,46 k=B[P]U=a[f]f=z(-3589)o=U[f]f=14 U=o(f,J,g)k[W]=U W=z(-3601)k=B[P]U=z(-3492)o=a[U]J=B[p[2]]g=z(-3578)f=J[g]U=o(f)g=255 k[W]=U W=z(-3602)k=B[P]J,f=220,z(-3524)U=a[f]f=z(-3589)o=U[f]f=100 U=o(f,J,g)k[W]=U J=z(-3526)k=B[P]f=a[J]W,J=z(-3527),z(-3527)U=f[J]w,C,f=0,28,z(-3594)o=U[f]k[W]=o k=B[P]o,W=14,z(-3664)k[W]=o o=z(-3494)W=a[o]o=z(-3503)k=W[o]o,f=z(-3552),z(-3514)U=B[P]W=k(o,U)U=a[f]g,J,f=0,8,z(-3503)o=U[f]k,f=z(-3522),0 U=o(f,J)o=z(-3494)W[k]=U W=a[o]o=z(-3503)k=W[o]o=z(-3537)W=k(o,R)f,k,J=z(-3467),z(-3561),32 U=a[f]f,o=z(-3503),W W=U[f]f=0 U=W(f,J,g,C)J=98 o[k]=U k,g,f=z(-3563),.5,z(-3467)U=a[f]f,C=z(-3503),-14 W=U[f]f=0 U=W(f,J,g,C)o[k]=U J,f,k,g=85,z(-3524),z(-3629),130 U=a[f]f=z(-3589)W=U[f]f,Q=35,nil U=W(f,J,g)J=1 o[k]=U W,f,g,k=z(-3572),z(-3524),1,z(-3601)o[k]=W k,C=z(-3602),1 U=a[f]f=z(-3503)W=U[f]f=1 U=W(f,J,g)o[k]=U J,k=z(-3526),z(-3527)f=a[J]J=z(-3527)U=f[J]f=z(-3594)W=U[f]o[k]=W J,k,W,U=z(-3514),z(-3664),18,z(-3494)o[k]=W W=a[U]U=z(-3503)k=W[U]U=z(-3552)W=k(U,o)f=a[J]k,J=z(-3522),z(-3503)U=f[J]g,J=8,0 f=U(J,g)W[k]=f U=z(-3494)W=a[U]U=z(-3503)k=W[U]U=z(-3635)W=k(U,R)k,U,J=z(-3561),W,z(-3467)f=a[J]J,g=z(-3503),0 W=f[J]J=.45 f=W(J,g,C,w)w=0 U[k]=f k,C,J=z(-3563),0,z(-3467)f=a[J]g,J=0,z(-3503)W=f[J]J=.51 f=W(J,g,C,w)W,J=1,z(-3524)U[k]=f k=z(-3623)U[k]=W W,C,k=z(-3661),255,z(-3601)U[k]=W R,k=nil,z(-3602)f=a[J]g,J=245,z(-3589)W=f[J]J=225 f=W(J,g,C)U[k]=f k,g=z(-3527),z(-3526)J=a[g]g=z(-3527)f=J[g]J=z(-3559)W=f[J]g=z(-3526)U[k]=W W,k=12.5,z(-3664)U[k]=W k=z(-3639)J=a[g]g=z(-3639)f=J[g]J=z(-3478)W=f[J]U[k]=W f=N(9555801,{p[2];P})W=z(-3663)k=F[W]W=z(-3634)W=k[W]W=W(k,f)U,W=nil,z(-3663)k=o[W]o=nil f=E(5411324,{p[2],P})W=z(-3634)P=G(P)F,W=nil,k[W]W=W(k,f)k,W=a[z(-3533)],{}else Q,W,k=nil,{},a[z(-3591)]end else if 1036793>k then J=z(-3580)f=B[p[3]]U=f[J]o,k=U,U and 9890310 or 3953319 elseif k<1146946 then P,k,U,o=z(-3524),5890197,95,70 F=a[P]P=z(-3589)y=F[P]P=45 F=y(P,o,U)W=F else k=14608045 end end end else if k<1496975 then if k>1437969 then if 1449423>k then k,f,o,J=3844449,.5,z(-3467),-8 P=a[o]o=z(-3503)F=P[o]U,o=-19,1 P=F(o,U,f,J)R=P elseif 1462595>k then k,s=13090351,not w j=s else o,k,U=nil,1026502,nil end else if 1333614>k then W=z(-3496)Q=N(12632612,{y})k=a[W]W=k(Q)Q=W k=Q and 16115072 or 13417809 elseif 1394892>k then y,Q=z(-3640),z(-3542)W=a[Q]R=a[y]Q=W(R)W=z(-3479)k=Q==W k=k and 12368262 or 1737925 elseif 1416027>k then F,U=P(y,F)k=F and 6447941 or 13265466 else q,X=z(-3563),z(-3471)W=r[q]S=a[X]X,c=z(-3503),0 q=S[X]n,X=3.2,0 S=q(X,n,c)X=z(-3563)k=W+S q=k S=y[X]W=q-S S=z(-3641)k=W[S]S=k k=S>o k=k and 9727377 or 4136326 end end else if 1851177>k then if k<1629254 then F,k,R,y,P,W,Q=nil,a[z(-3650)],nil,nil,nil,{},nil elseif k<1760065 then R=b(15789805,{})W=z(-3496)k=a[W]y={k(R)}W,Q=y[1],y[2]y=m()B[y]=Q R=W W,k=R,R and 7741687 or 2677083 elseif k<1813368 then W,k={P},a[z(-3627)]else c=z(-3494)n=r[c]c,k=z(-3497),735947 X=n[c]q=X end else if k<1974389 then y=B[p[1]]Q=D[1]R=Q==y k,W=R and 4291479 or 7184897,R elseif 2122937>k then l=z(-3547)s=g[l]l,h=z(-3659),z(-3645)l,k=s[l],524966 l=l(s,h)w=l else k=W and 5803170 or 1026502 end end end end else if k<3369539 then if k<2667738 then if 2542773>k then if k<2364509 then f,U=z(-3645),z(-3659)U,k=R[U],14889825 U=U(R,f)P=U elseif 2402513>k then y,J=z(-3494),0 W=a[y]y=z(-3503)k=W[y]o,y=z(-3526),z(-3504)W=k(y)y,f,k=W,48,z(-3658)W,g=z(-3498),48 y[k]=W k,W=z(-3565),7377991>=12012629 y[k]=W P=a[o]k,o=z(-3632),z(-3632)F=P[o]P=z(-3538)W=F[P]y[k]=W F,W,k=z(-3494),100,z(-3523)y[k]=W W,k,U=Q,z(-3521),z(-3467)y[k]=W W=a[F]F=z(-3503)k=W[F]F=z(-3654)W=k(F)F=m()B[F]=W k=B[F]o=a[U]U=z(-3503)P=o[U]U=0 o=P(U,f,J,g)W,J=z(-3561),.2 k[W]=o f,T,W,U=0,74,z(-3563),z(-3467)k=B[F]g=0 o=a[U]U=z(-3503)P=o[U]Q,U=nil,.02 o=P(U,f,J,g)f=45 k[W]=o W=z(-3629)k=B[F]U=z(-3524)o=a[U]r,U,J=52,z(-3589),75 P=o[U]U=20 o=P(U,f,J)P=0 k[W]=o J=z(-3617)k=B[F]W=z(-3623)k[W]=P W,o=z(-3539),z(-3662)k=B[F]f=B[p[2]]U=f..J P=o..U k[W]=P W,f=z(-3618),1 k=B[F]U=z(-3524)o=a[U]U,J=z(-3503),1 P=o[U]U=1 o=P(U,f,J)k[W]=o W=z(-3505)k=B[F]f,P=z(-3526),0 k[W]=P W,h=z(-3596),z(-3524)k=B[F]U=a[f]f=z(-3596)o=U[f]U=z(-3550)P=o[U]k[W]=P P=10 o=E(15816769,{F,p[2]})W=z(-3636)k=B[F]k[W]=P P,j=14513972~=12303464,z(-3643)k=B[F]W=z(-3520)k[W]=P P,W=y,z(-3521)k=B[F]k[W]=P P=z(-3653)W=a[P]P=z(-3543)k=W[P]P,U=2,z(-3514)W=k(P,o)P=z(-3494)W=a[P]P=z(-3503)k=W[P]P=z(-3552)o=B[F]W=k(P,o)k=z(-3522)o=a[U]f,U=0,z(-3503)P=o[U]U=1 o=P(U,f)P,J,i=z(-3494),255,36 W[k]=o W=a[P]P=z(-3503)k=W[P]P,w=z(-3506),392 o=B[F]g=275 W=k(P,o)P,k,U=W,z(-3469),z(-3524)o=a[U]f,U=215,z(-3589)W=o[U]U=130 o=W(U,f,J)P[k]=o k,o,W=z(-3616),z(-3494),2 P[k]=W J=z(-3467)W=a[o]o=z(-3503)k=W[o]o=z(-3579)W=k(o)C=0 o=m()B[o]=W k=B[o]W=z(-3561)f=a[J]J,O=z(-3503),46 U=f[J]K=m()J=0 f=U(J,g,C,w)k[W]=f k=B[o]J,W=z(-3467),z(-3563)f=a[J]g,C,w,J=0,.2,0,z(-3503)U=f[J]J=.08 q=E(13000873,{p[5]})f=U(J,g,C,w)J=z(-3524)k[W]=f k=B[o]W,C=z(-3629),48 f=a[J]J=z(-3589)U=f[J]g,J=30,16 f=U(J,g,C)U=0 k[W]=f k=B[o]W,J=z(-3655),z(-3514)k[W]=U U,W=15947820>9016360,z(-3520)k=B[o]k[W]=U W=z(-3581)k=B[o]U=15891028>=15354186 k[W]=U U=12603107~=10487206 k=B[o]W=z(-3518)k[W]=U W,U=z(-3521),y k=B[o]k[W]=U U,C=z(-3494),255 W=a[U]U=z(-3503)k=W[U]U,g=z(-3552),14 f=B[o]W=k(U,f)f=a[J]k,J=z(-3522),z(-3503)U=f[J]J=0 f=U(J,g)W[k]=f J,U=z(-3524),z(-3494)W=a[U]U=z(-3503)k=W[U]U=z(-3506)f=B[o]W=k(U,f)g,k=210,z(-3469)f=a[J]J,U=z(-3589),W W=f[J]J=120 f=W(J,g,C)U[k]=f k,g,W=z(-3616),z(-3525),2 U[k]=W f=z(-3494)W=a[f]f=z(-3503)k=W[f]f=z(-3609)J=B[o]W=k(f,J)J=a[g]f,k,g=W,z(-3469),z(-3503)W=J[g]w=a[j]j=z(-3503)C=w[j]j=0 l=a[h]h=z(-3589)s=l[h]h=22 l={s(h,O,T)}T=22 w=C(j,H(l))s=z(-3643)j=a[s]s,O=z(-3503),z(-3524)C=j[s]h=a[O]s,O=1,z(-3589)l=h[O]O=12 h={l(O,T,i)}j={C(s,H(h))}g={w;H(j)}J=W(g)f[k]=J k,W,J=z(-3541),45,z(-3494)f[k]=W W=a[J]J=z(-3503)k=W[J]s,C=42,z(-3467)g=B[o]w,J=0,z(-3579)W=k(J,g)j,J=0,W g=a[C]k,C=z(-3561),z(-3503)W=g[C]C=1 g=W(C,w,j,s)j,w,C=105,65,z(-3524)J[k]=g k=z(-3629)g=a[C]C=z(-3589)W=g[C]C=28 g=W(C,w,j)J[k]=g W,k=0,z(-3655)J[k]=W g,w=z(-3494),z(-3514)W=a[g]g,j=z(-3503),14 i=m()k=W[g]l,g=0,z(-3552)W=k(g,J)k=z(-3522)C=a[w]T=m()w=z(-3503)g=C[w]w=0 C=g(w,j)g=z(-3494)W[k]=C w=z(-3467)W=a[g]g=z(-3503)k=W[g]s,g=1,z(-3635)W=k(g,J)k=z(-3561)C=a[w]j,w,g=-45,z(-3503),W W=C[w]w=1 C=W(w,j,s,l)g[k]=C k,w,s,l=z(-3563),z(-3467),0,0 C=a[w]w=z(-3503)W=C[w]w,j=0,38 C=W(w,j,s,l)g[k]=C W,k,w,s=1,z(-3623),z(-3524),255 g[k]=W W,k,l=z(-3557),z(-3601),0 g[k]=W C=a[w]h,w,k,j=28,z(-3589),z(-3602),248 W=C[w]w=230 C=W(w,j,s)j=z(-3526)g[k]=C k,s=z(-3527),28 w=a[j]j=z(-3527)C=w[j]w=z(-3594)W=C[w]g[k]=W W,k,y=14,z(-3664),nil g[k]=W j=z(-3526)w=a[j]R,k,j=nil,z(-3639),z(-3639)C=w[j]j,w=z(-3467),z(-3478)W=C[w]C=z(-3494)g[k]=W W=a[C]C=z(-3503)k=W[C]C=z(-3537)W=k(C,J)k,C=z(-3561),W w=a[j]j=z(-3503)W=w[j]j=0 w=W(j,s,l,h)C[k]=w f,j=nil,z(-3467)w=a[j]k,l,h,j,s=z(-3563),.5,-14,z(-3503),8 W=w[j]j=0 w=W(j,s,l,h)O=m()C[k]=w k,j=z(-3629),z(-3524)w=a[j]l,s,j=140,90,z(-3589)W=w[j]j=40 w=W(j,s,l)W=z(-3510)C[k]=w s,k=255,z(-3601)C[k]=W k,j=z(-3602),z(-3524)w=a[j]j,l=z(-3589),255 W=w[j]j=255 w=W(j,s,l)C[k]=w s=z(-3526)j=a[s]k,s=z(-3527),z(-3527)w=j[s]j=z(-3594)W=w[j]s=z(-3514)C[k]=W k,g,w,W=z(-3664),nil,z(-3494),18 C[k]=W W=a[w]w=z(-3503)k=W[w]w=z(-3552)W=k(w,C)k=z(-3522)j=a[s]s=z(-3503)w=j[s]s,l=0,8 j=w(s,l)W[k]=j k=B[p[3]]w=B[F]W=k(w)k=B[p[3]]w=B[o]s=z(-3663)W=k(w,J)w=m()k=15789674~=10647965 B[w]=k k=N(6348357,{w;o})J,j=nil,k W=B[F]k=W[s]W=z(-3634)W=k[W]W=W(k,j)W=z(-3663)k=C[W]W=z(-3634)W=k[W]W=W(k,j)k=Z(13142982,{o,p[4]})s=k k=b(967022,{o;p[5]})l,U=k,nil k=e(9300201,{o,p[4]})F=G(F)h=k k=M(10137699,{})B[O]=k k=x(13517010,{p[6],p[7]})B[T]=k k=e(3947680,{})w=G(w)B[i]=k k=0 B[K]=k W=z(-3570)k=s(W,r,q)q=Z(8487216,{p[5]})o=G(o)r,W=98,z(-3595)k=s(W,r,q)W=z(-3540)q=Z(3442687,{p[5]})r=144 k=s(W,r,q)W,r=z(-3509),190 q=Z(10287949,{p[5]})k=s(W,r,q)P,W,r=nil,236,284 k=l(W)q=e(13015111,{p[5]})W=z(-3556)k=s(W,r,q)C,W,r=nil,z(-3590),336 q=v(2993121,{T,p[6]})k=h(W,r,q)W=B[p[8]]r=z(-3646)k=W[r]r=N(10476859,{p[6],O,p[5];T;K;i;p[7]})T=G(T)O=G(O)l,j=nil,nil K=G(K)W=z(-3634)W=k[W]W=W(k,r)W,h,s,k={},nil,nil,a[z(-3534)]i=G(i)elseif 2449676>k then F=z(-3659)F,P=R[F],z(-3642)F=F(R,P)W,k=F,14763524 else k=f k,o=3953319,U end else if k<2635286 then k=g k,U=2459936,J elseif k<2651677 then k=W and 6190208 or 6649416 else k,o=8757311,nil end end else if k<3023776 then if k<2770463 then k=W and 1280584 or 766324 elseif 2884567>k then k,l=6937012,z(-3483)s=a[l]l=s()s=B[p[5]]j=l-s s=.35 w=j>s g=w elseif 2949206>k then C=z(-3547)g=o[C]C,w=z(-3659),z(-3645)C,k=g[C],8055164 C=C(g,w)f=C else k=B[p[1]]W=k()Q=W W=B[p[2]]R=z(-3547)k=W[R]R,W=k,Q k=Q and 10348765 or 2644962 end else if 3140238>k then F=z(-3526)Q=B[p[1]]R=z(-3644)W=Q[R]y=a[F]F=z(-3644)R=y[F]y=z(-3593)Q=R[y]k=W==Q k=k and 9775855 or 5486233 elseif 3261218>k then k=z(-3546)k=F[k]k=k(F,U)k=7289948 else W,k={Q;R},a[z(-3493)]end end end else if k<4031122 then if k>3661429 then if k<3896064 then k=y k,W=R and 14066369 or 12240736,R elseif k<3950499 then R,Q,y,F=D[2],D[1],D[3],z(-3480)W=a[F]F=z(-3503)k=W[F]W=k()F,k,U=W,z(-3568),z(-3526)W={Q}F[k]=W k=z(-3630)o=a[U]U=z(-3545)P=o[U]o=z(-3587)W=P[o]F[k]=W U=345 f,W=U,-1 o=W W,U,k=0,15,nil J=U U,P=0,k g,k=J<U,9770664 U=W-J else k=o and 12329799 or 8757311 end else if 3447560>k then W,Q=z(-3574),D[1]R=Q k=B[p[1]]Q=nil k[W]=R k,W=a[z(-3603)],{}elseif k<3462637 then w=z(-3547)C=g[w]w=z(-3645)k=C[w]j,s,C=y,k,k k=y and 14462167 or 13551216 elseif k<3475626 then g,k,J=nil,200354,nil else k=W and 13544539 or 10971219 end end else if k>4231287 then if k<4492464 then R=B[p[2]]W,k=R,7184897 elseif k<4694107 then k,W=z(-3560),16 F[k]=W k=9559077 else k=U k,W=2154919,o end else if k<4122625 then K,k,r=z(-3524),9294394,210 i=a[K]K=z(-3589)T=i[K]K,q=80,255 i=T(K,r,q)h=i elseif k<4147661 then i,S,r,q,k,T,K=nil,nil,nil,nil,8319694,nil,nil elseif 4165046>k then l=B[p[3]]h=z(-3574)s=l[h]j,k=s,s and 15721009 or 6659117 else k,h=i,T k=T and 9294394 or 4108925 end end end end end else if 6599694>k then if k>5854556 then if k<6193382 then if k<6104180 then if 5878360>k then J,C=z(-3486),z(-3480)k=f[J]J,h,s=k,z(-3471),z(-3526)g=a[C]C=z(-3503)k=g[C]j=z(-3547)g=k()w=o[j]i,k,C=0,z(-3568),{R;w}g[k]=C k=z(-3630)j=a[s]s=z(-3545)w=j[s]j=z(-3587)C=w[j]g[k]=C C,s=z(-3515),z(-3563)k=a[C]j=y[s]l=a[h]h,O=z(-3503),1.5 s=l[h]T,h=0,0 l=s(h,O,T)w=j-l C=z(-3564)C,T,s=k[C],2.5,4.5 j=J*s C=C(k,w,j,g)l,w=z(-3563),z(-3515)k=a[w]s=y[l]O=z(-3471)h=a[O]w,O=z(-3564),z(-3503)w=k[w]l=h[O]O=0 h=l(O,T,i)j=s+h l=4.5 s=J*l w=w(k,j,s,g)k=C and 1451823 or 13090351 j=C elseif k<5920386 then k=R P,R,y=k,W,k o=B[p[1]]k,F=o and 9895553 or 15073697,o elseif k<6015201 then s,j=z(-3466),z(-3547)k=g[j]j=z(-3659)j=k[j]j=j(k,s)s=B[p[3]]l=z(-3625)k=s[l]k=k and 10142719 or 13006407 else k=g and 14351464 or 14802001 end else if 6150576>k then k,W=F,y k=y and 5890197 or 1047085 elseif 6181414>k then y=W W,k=R,R and 2439416 or 14763524 else U,W=z(-3547),z(-3645)k=R[W]o=Q[U]W,U=z(-3484),z(-3645)P=o[U]o,U,f=z(-3484),z(-3484),0 F=P[o]o=a[U]U,J=z(-3503),2 P=o[U]U=0 o=P(U,f,J)y=F*o k[W]=y k=6649416 end end else if k>6459528 then if k<6490914 then y,k=z(-3563),16189221>11962422 B[p[1]]=k F,P=z(-3563),z(-3612)R=B[Q]W=R[y]k=13811321 B[p[2]]=W y=B[p[3]]R=y[F]B[p[4]]=R F=B[Q]y=F[P]F=z(-3634)F=y[F]P=b(3054431,{Q,p[1]})F=F(y,P)elseif k<6530342 then k,g=14802001,nil else J=f j=B[p[1]]w=g~=j C,k=w,w and 9428670 or 4743074 end else if 6205096>k then W,k,Q={},a[z(-3558)],nil elseif k<6280996 then j=z(-3547)w=f[j]s,k,j=z(-3645),9113106,z(-3659)j=w[j]j=j(w,s)g=j elseif k<6398149 then W=B[p[1]]Q,k=z(-3518),not W B[p[1]]=k W=B[p[2]]R=B[p[1]]k=a[z(-3624)]W[Q]=R W={}else J=z(-3622)f=a[J]J,C,o=z(-3567),z(-3622),F k=f[J]g=a[C]C,w=z(-3490),z(-3658)J=g[C]C=U[w]g=J(C)J=z(-3536)f=k(g,J)k=f and 11681036 or 202081 end end end else if k>5448778 then if k<5654028 then if k<5506621 then k,W=a[z(-3660)],{}elseif 5573745>k then r,k,K=nil,4801112,nil elseif k<5634222 then j,k=C,C and 9140462 or 8761307 else k=Q B[p[1]]=k k=6196556 end else if 5731630>k then k=W and 11389113 or 10913315 elseif k<5822879 then k=B[p[4]]U={k()}o,W=U[2],U[1]U=W W=U k=U and 16279786 or 13198175 else k=12354347>=13909608 W={k}k=a[z(-3472)]end end else if k>5012183 then if k<5082537 then C=nil F=G(F)J=G(J)U=G(U)o=G(o)R=G(R)k=a[z(-3476)]P=G(P)y=G(y)g=nil f=G(f)W={}elseif k<5250934 then s,w,k,g=1.2,z(-3484),z(-3484),z(-3484)J=f[g]C=a[w]w=z(-3503)g=C[w]w,j=0,0 C=g(w,j,s)W=J*C y[k]=W k=14331772 else U,W=z(-3578),z(-3578)k=B[p[1]]y=z(-3610)R=a[y]y=z(-3652)Q=R[y]y=120 o=B[p[1]]P=o[U]o=4 F=P+o P=z(-3578)R=Q(y,F)k[W]=R R=z(-3492)k=B[p[2]]W=z(-3601)Q=a[R]F=B[p[1]]y=F[P]R=Q(y)k[W]=R k,W=a[z(-3633)],{}end else if 4772093>k then k=C and 3452433 or 3472842 elseif 4819113>k then k,i,T=15377062,nil,nil elseif k<4893474 then U=z(-3524)k=B[p[1]]Q=B[p[2]]F=z(-3598)y=a[F]F,J=z(-3503),245 R=y[F]F=.1 y=R(F)W,f=z(-3511),180 o=a[U]F,W,U=z(-3629),k[W],z(-3589)P=o[U]U=80 o=P(U,f,J)R={[F]=o}W=W(k,Q,y,R)U,k=z(-3524),z(-3608)k=W[k]k=k(W)Q=z(-3653)W=a[Q]Q=z(-3499)k=W[Q]Q=.1 W=k(Q)F=z(-3598)k=B[p[1]]J=175 Q=B[p[2]]y=a[F]f,F=115,z(-3503)R=y[F]F=.1 y=R(F)F=z(-3629)o=a[U]U=z(-3589)P=o[U]W=z(-3511)W,U=k[W],35 o=P(U,f,J)R={[F]=o}W=W(k,Q,y,R)k=z(-3608)k=W[k]k=k(W)k=B[p[3]]W=k()k,W=a[z(-3614)],{}else Q,F=D[1],z(-3637)y=Q[F]U=z(-3526)o=a[U]U=z(-3637)P=o[U]o=z(-3628)F=P[o]R=y==F k,W=R and 9212756 or 15295680,R end end end end else if k<7762151 then if k<7258845 then if k>6983173 then if 7107116>k then n,K=6,z(-3563)W=R[K]c=0 K=j*T k=W+K K,X,W=k,z(-3471),z(-3515)k=a[W]S=a[X]X=z(-3503)q=S[X]X=0 S=q(X,n,c)r=K+S X=z(-3471)S=a[X]n,W,X,c=-16,z(-3564),z(-3503),0 q=S[X]W,X=k[W],0 S=q(X,n,c)W=W(k,r,S,F)r=W k,W=r and 9390427 or 16187609,r elseif k<7206320 then k=W and 8742815 or 974847 else k=B[p[1]]W=k()Q,k=W,z(-3659)W,k=z(-3498),Q[k]k=k(Q,W)R=k k=R and 7833380 or 2365610 end else if k<6654266 then k,W,Q,R=a[z(-3600)],{},nil,nil elseif 6734797>k then k=j and 10713816 or 10287064 elseif k<6873745 then U,f,k=nil,nil,2658393 else W,k=g,C k=10657025 end end else if k<7539855 then if k<7304604 then g,C,w,J,k=nil,nil,nil,nil,6810478 elseif 7410156>k then f=z(-3547)W=U[f]f=z(-3645)k=W[f]f=k k=P and 5090544 or 12232753 elseif k<7514930 then P,U=y(F,P)k=P and 16561447 or 1246807 else k,W=a[z(-3468)],{}end else if k<7566928 then k=U and 12972061 or 2658393 elseif k<7662321 then U=z(-3569)U,y=R[U],z(-3619)k=a[y]o={U(R)}U={k(H(o))}P,y,F,k=U[3],U[1],U[2],7501053 else Q=B[y]k,W=2677083,Q end end end else if k<8444102 then if k>8138850 then if 8271115>k then U,J=z(-3524),248 o=a[U]k,f,U=6128533,189,z(-3589)P=o[U]U=56 o=P(U,f,J)y=o elseif 8360341>k then j,w,k,C=nil,nil,9770664,nil else o=z(-3648)P=B[p[1]]F=P[o]y=not F Q,k=y,10408816 end else if k<7807997 then o,k=F,4694765 elseif k<7860399 then k=z(-3501)k=R[k]k=k(R)k=2365610 elseif 7971291>k then k,F,y=6172620,z(-3645),z(-3659)y=R[y]y=y(R,F)W=y else k,U=J,f k=7550902 end end else if k>8800681 then if k<8855825 then k=J and 12571376 or 16616856 elseif k<8922622 then U=P C=B[p[1]]g=f~=C J,k=g,g and 12836188 or 8840056 else j,k=5001613<=16271209,z(-3532)F[k]=j k=z(-3546)k=F[k]k=k(F,U)k=7289948 end else if 8615015>k then W=z(-3580)k=B[p[1]]Q=D[1]R=Q k[W]=R Q,k,W=nil,a[z(-3599)],{}elseif k<8750063 then R=z(-3563)W=Q[R]R=B[p[3]]g,P=z(-3575),z(-3467)k=W-R R,W=k,z(-3563)k=B[p[4]]F=a[P]f,P=z(-3575),z(-3503)y=F[P]U=B[p[5]]o=U[f]U=z(-3576)P=o[U]J=B[p[5]]f=J[g]J=z(-3586)U=f[J]w,J=z(-3470),z(-3575)f=R[J]o=U+f J=B[p[5]]g=z(-3470)f=J[g]J=z(-3576)U=f[J]C=B[p[5]]g=C[w]C=z(-3586)J=g[C]C=z(-3470)g=R[C]f=J+g R=nil F=y(P,o,U,f)k[W]=F k=974847 elseif 8759309>k then o,C=z(-3619),z(-3482)k=a[o]J=B[p[7]]C=J[C]g={C(J)}J={k(H(g))}o,k,f,U=J[1],200354,J[3],J[2]else k=j and 10285449 or 3226046 end end end end end end else if k<13003640 then if k<10358371 then if 9782748>k then if k>9441182 then if k>9734190 then if 9755834>k then k=F k,W=2644962,y elseif 9773259>k then C,U=not g,J+U W=U<=f W=C and W C=U>=f C=g and C W=C or W C=14098888 k=W and C W=1782206 k=k or W else k=15456229<2090430 B[p[2]]=k k=5486233 end else if k<9504748 then W=z(-3619)k=a[W]o=z(-3569)o=Q[o]P={o(Q)}o={k(H(P))}F,W,y=o[3],o[1],o[2]P,k=W,1403140 elseif 9557439>k then k=B[p[1]]W,y=z(-3578),z(-3610)R=a[y]y=z(-3491)Q=R[y]y=16 o=B[p[1]]U=z(-3578)P=o[U]o=4 F=P-o R=Q(y,F)k[W]=R R,W=z(-3492),z(-3601)k=B[p[2]]Q=a[R]F=B[p[1]]P=z(-3578)y=F[P]R=Q(y)k[W]=R W,k={},a[z(-3517)]elseif k<9643227 then k=10971219 else W,k=q,S o=k k,P=4136326,W end end else if 9297297>k then if k<9126784 then J,k=g,C k=8840056 elseif 9176609>k then k,j=8761307,w elseif 9253575>k then k=W and 5647965 or 6196556 else k,l=O,nil j[k]=h k=14125020 end else if 9345314>k then R,Q=D[2],D[1]y=m()F=z(-3494)B[y]=D[3]W=a[F]F=z(-3503)k=W[F]U,F=z(-3467),z(-3537)P=B[p[1]]W=k(F,P)f=0 F=m()g=38 B[F]=W W=z(-3561)k=B[F]o=a[U]U=z(-3503)P=o[U]U,J=.9,0 o=P(U,f,J,g)J,U=0,z(-3467)k[W]=o k=B[F]o=a[U]W,U,f=z(-3563),z(-3503),0 P=o[U]U=.05 o=P(U,f,J,R)k[W]=o W=z(-3629)k=B[F]U=z(-3524)o=a[U]U=z(-3589)P=o[U]J,f,U=175,115,35 o=P(U,f,J)k[W]=o U=z(-3524)k=B[F]P,W=Q,z(-3601)k[W]=P W,J=z(-3602),255 k=B[F]o=a[U]U,f=z(-3589),255 P=o[U]U=255 o=P(U,f,J)f=z(-3526)k[W]=o k=B[F]U=a[f]W,f=z(-3527),z(-3527)o=U[f]U=z(-3594)P=o[U]k[W]=P k=B[F]W,P=z(-3664),13 k[W]=P P=z(-3494)W=a[P]J,P=255,z(-3503)k=W[P]P=z(-3552)o=B[F]U=z(-3514)W=k(P,o)o=a[U]f,k,R,U=10,z(-3522),nil,z(-3503)P=o[U]U=0 o=P(U,f)W[k]=o U,P=z(-3524),z(-3494)W=a[P]P=z(-3503)k=W[P]o=B[F]P,Q=z(-3506),nil W=k(P,o)o=a[U]k,f,P,U=z(-3469),220,W,z(-3589)W=o[U]U=140 o=W(U,f,J)P[k]=o o,k,W=z(-3663),z(-3616),1.2 P[k]=W W=B[F]k=W[o]W,P=z(-3634),nil o=Z(4837114,{p[2];F,y})F=G(F)y=G(y)W=k[W]W=W(k,o)W,k={},a[z(-3488)]elseif k<9409548 then S,n=k,z(-3494)X=r[n]k,q=X and 1844531 or 735947,X else l=z(-3547)s=g[l]j=k k,w=s and 2090955 or 524966,s end end end else if 10140209>k then if 9941325>k then if 9834318>k then k,J=14331772,nil elseif k<9884653 then k,W=J,f k=13198175 elseif k<9892931 then f=k k,U=P and 16239006 or 2459936,P else k,f,g=15073697,z(-3524),255 U=a[f]f=z(-3589)o=U[f]J,f=255,255 U=o(f,J,g)F=U end else if k<9997464 then O=z(-3547)k=B[p[2]]h=g[O]O=nil l=k(h,O)k=z(-3507)O,i=k,k T,k=l,l and 14425499 or 4171096 elseif 10072765>k then k=B[p[6]]W=k(R,y,f)g=W k=g and 504882 or 11831863 else R,Q=D[2],D[1]k=not Q k=k and 5842589 or 9453695 end end else if 10286256>k then if k<10149336 then k=not j k=k and 16558044 or 9987097 elseif k<10188736 then C=z(-3547)g=U[C]w,C=z(-3645),z(-3659)C=g[C]C=C(g,w)k,f=9878996,C elseif k<10253483 then k,W=a[z(-3665)],{Q}else s,O=z(-3471),z(-3575)j=a[s]s=z(-3503)k=j[s]h=z(-3554)l=J[h]s=-l h=J[O]l=0 j=k(s,l,h)O,h=8,z(-3563)l=y[h]h=j*O k=z(-3546)k=F[k]s=l+h k=k(F,s)k,j=7289948,nil end else if 10287506>k then l,k,h=z(-3471),z(-3561),2 s=a[l]l,O=z(-3503),1 j=s[l]l=2 s=j(l,h,O)j=1 C[k]=s k=z(-3473)C[k]=j k=5950576 elseif k<10318357 then W,Q=z(-3481),D[1]R=Q k=B[p[1]]Q=nil k[W]=R W,k={},a[z(-3566)]else F,o=k,z(-3547)P=Q[o]k,y=P and 601885 or 9741004,P end end end end else if k<12218010 then if 10942267>k then if k<10566942 then if k<10388396 then W=B[p[1]]k=not W y,Q=k,k B[p[1]]=k F=B[p[1]]k,R=F and 1447024 or 3844449,F elseif 10436258>k then k=R k,W=363092,Q elseif k<10470279 then k,w,f=y,z(-3526),z(-3598)y=W W=B[p[2]]P=B[p[3]]U=a[f]f,k=z(-3503),a[z(-3582)]o=U[f]f=.2 C=a[w]w=z(-3548)g=C[w]C=z(-3551)J=g[C]F,w=z(-3511),z(-3526)U=o(f,J)J,F,f=z(-3629),W[F],z(-3563)o={[f]=Q,[J]=y}F=F(W,P,U,o)W=z(-3608)W=F[W]W=W(F)W=B[p[2]]F,f=z(-3511),z(-3598)F=W[F]P=B[p[4]]Q=nil U=a[f]f=z(-3503)o=U[f]C=a[w]w,f=z(-3548),.2 g=C[w]C=z(-3551)J=g[C]U=o(f,J)f=z(-3629)o={[f]=R}F=F(W,P,U,o)W,y=z(-3608),nil W=F[W]W=W(F)R=nil W=B[p[5]]P=B[p[1]]F=W(P)W={}else R=z(-3547)W=B[p[1]]k=W[R]Q,R=D[1],k W,k=R,R and 7887419 or 6172620 end else if 10685420>k then k=W and 10007831 or 9789641 elseif 10813565>k then i,l=z(-3513),z(-3471)s=a[l]l,k=z(-3503),z(-3561)j=s[l]T,O=z(-3513),z(-3513)h=B[p[3]]l=h[O]O=B[p[3]]h=O[T]T=B[p[3]]O=T[i]s=j(l,h,O)j=.7 C[k]=s k=z(-3473)C[k]=j j,k=2951229>14932688,z(-3497)C[k]=j k=5950576 else W=z(-3619)k=a[W]o=B[p[2]]f=z(-3482)f=o[f]U={f(o)}o={k(H(U))}k,W,P,F=13689445,o[1],o[3],o[2]o=W end end else if k<11650798 then if 11180166>k then f=z(-3502)U=B[p[3]]o=U[f]k,W=o and 13289913 or 2154919,o elseif 11434016>k then P,k=z(-3610),nil F=a[P]P=z(-3555)W=F[P]W={k,W}k=a[z(-3535)]elseif 11549740>k then k=11576027~=11626698 W={k}k=a[z(-3613)]else P,k,o=z(-3659),5660091,z(-3645)P=y[P]P=P(y,o)F=not P W=F end else if 11756449>k then k=4715336<10797965 W={k}k=a[z(-3583)]elseif k<12017565 then k,g=9789641,nil else W=z(-3515)k=a[W]T,K=s,z(-3563)i=R[K]W,q=z(-3564),3 r=T+q W=k[W]K=j*r W=W(k,i,K,F)i=W k=not i k=k and 7029335 or 4801112 end end end else if k<12566030 then if 12349030>k then if k<12236744 then C,g,w=z(-3592),z(-3547),z(-3659)k=B[p[2]]J=U[g]w=U[w]g={w(U,C)}W=k(J,H(g))J=W k,W=J and 12378580 or 10657025,J elseif k<12249352 then U,k,F=-8,14066369,z(-3467)y=a[F]F,o=z(-3503),.5 R=y[F]P,F=3,0 y=R(F,P,o,U)W=y elseif 12293883>k then k=9559077 else k=B[p[4]]o=k()U,k=o,o and 14015814 or 7550902 end else if 12373421>k then W=z(-3496)k=a[W]y=z(-3640)R=a[y]y={k(R)}Q,W=y[2],y[1]R=W W,k=R,R and 15922380 or 28775 elseif 12469632>k then C,j=k,22 w=o<j k,g=w and 2863843 or 6937012,w else C,k=f,g Q,R=C,k k=6510713 end end else if k>12811488 then if k<12904124 then C,j=k,z(-3547)w=f[j]g,k=w,w and 6213636 or 9113106 elseif k<12986467 then J=z(-3547)f=o[J]J=z(-3645)U=f[J]l,f=z(-3563),z(-3563)k=U[f]J,U=z(-3471),k f=a[J]j,J,C=z(-3563),z(-3503),z(-3575)k=f[J]g=U[C]w=y[j]j=z(-3575)C=w[j]J=g-C j=z(-3554)w=U[j]s=y[l]l,g=z(-3554),0 j=s[l]C=w-j f=k(J,g,C)g=z(-3641)J=f[g]g=.5 k=J>g k=k and 5866523 or 6810478 else Q=D[1]k=B[p[1]]R,W=Q,z(-3502)Q=nil k[W]=R k,W=a[z(-3585)],{}end else if 12601994>k then g,J=z(-3642),z(-3547)k=f[J]J=z(-3659)J=k[J]J=J(k,g)g,k=J,J and 13883589 or 6079827 elseif k<12687921 then Q=z(-3494)W=a[Q]Q=z(-3503)k=W[Q]Q=z(-3579)W=k(Q)Q=W W=B[p[1]]k=z(-3521)Q[k]=W k=z(-3501)k=Q[k]k=k(Q)k,W,Q=a[z(-3553)],{},nil elseif k<12765009 then R,W=z(-3489),z(-3539)k=B[p[1]]y=B[p[2]]Q=R..y k[W]=Q k=7528808 else k,W=3478410,y end end end end end else if 14789795>k then if 13847455>k then if 13305046>k then if k>13170578 then if 13231820>k then k=W and 7319260 or 1473367 elseif k<13277689 then k=R and 7582955 or 14608045 else U=k k,o=y and 7782615 or 4694765,y end else if k<13010759 then k=j and 14350184 or 14125020 elseif 13052731>k then k=B[p[1]]W,Q=z(-3625),D[1]R=Q Q=nil k[W]=R W,k={},a[z(-3549)]elseif 13116666>k then k=j and 8973651 or 5620480 else R,F,o,Q=D[2],z(-3494),z(-3467),D[1]y=m()B[y]=D[3]J=38 W=a[F]F,f=z(-3503),0 k=W[F]F=z(-3579)P=B[p[1]]W=k(F,P)k=z(-3561)P=a[o]F,j,o,U=W,22,z(-3503),0 W=P[o]o=.9 P=W(o,U,f,J)F[k]=P k,f,o=z(-3563),0,z(-3467)P=a[o]o=z(-3503)W=P[o]o,U=.05,0 P=W(o,U,f,R)s=16 F[k]=P k,o=z(-3629),z(-3524)P=a[o]o=z(-3589)W=P[o]o,U,f=24,46,72 P=W(o,U,f)W=0 F[k]=P C,U,f,P,k=0,z(-3514),10,z(-3494),z(-3655)F[k]=W W=a[P]P=z(-3503)k=W[P]P=z(-3552)W=k(P,F)o=a[U]U,J=z(-3503),180 P=o[U]k,U=z(-3522),0 o=P(U,f)W[k]=o P=z(-3494)W=a[P]P,w=z(-3503),0 k=W[P]U,P=z(-3524),z(-3506)W=k(P,F)k=z(-3469)o=a[U]P,f,U=W,130,z(-3589)W=o[U]U=65 o=W(U,f,J)P[k]=o f,o,k,W=z(-3467),z(-3494),z(-3616),1 P[k]=W W=a[o]o=z(-3503)k=W[o]o,g,J=z(-3635),1,0 W=k(o,F)o,k=W,z(-3561)U=a[f]f=z(-3503)W=U[f]f=.72 U=W(f,J,g,C)f,J=z(-3467),0 o[k]=U g=0 U=a[f]f,k=z(-3503),z(-3563)W=U[f]f,C=.24,0 U=W(f,J,g,C)o[k]=U k,W=z(-3623),1 o[k]=W k,W,C=z(-3601),Q,44 o[k]=W f,J=z(-3524),245 U=a[f]g,f,k=255,z(-3589),z(-3602)W=U[f]f=225 U=W(f,J,g)J=z(-3526)o[k]=U f=a[J]J,k=z(-3527),z(-3527)U=f[J]f=z(-3559)W=U[f]o[k]=W k,W=z(-3664),12.5 o[k]=W k,J=z(-3639),z(-3526)f=a[J]J=z(-3639)U=f[J]f=z(-3478)W=U[f]o[k]=W U=z(-3494)W=a[U]g,U=z(-3467),z(-3503)k=W[U]U=z(-3537)W=k(U,F)U=m()B[U]=W k=B[U]J=a[g]g,W=z(-3503),z(-3561)f=J[g]g=0 J=f(g,C,w,j)g,C=z(-3467),10 k[W]=J w,o,W=.5,nil,z(-3563)k=B[U]j=-11 J=a[g]g=z(-3503)f=J[g]g=0 J=f(g,C,w,j)g=z(-3524)k[W]=J Q,C,W=nil,70,z(-3629)k=B[U]P=nil J=a[g]g=z(-3589)f=J[g]w,g=95,45 J=f(g,C,w)k[W]=J k=B[U]f,W=z(-3512),z(-3601)k[W]=f k=B[U]g,f,W=z(-3514),15287772>=16173755,z(-3485)k[W]=f f=z(-3494)W=a[f]f=z(-3503)k=W[f]J=B[U]f=z(-3552)W=k(f,J)J=a[g]g,j=z(-3503),0 f=J[g]F,g,k,C=nil,1,z(-3522),0 J=f(g,C)f=z(-3494)W[k]=J W=a[f]C,f=z(-3467),z(-3503)k=W[f]J=B[U]f=z(-3579)W=k(f,J)f=m()B[f]=W k=B[f]W=z(-3561)g=a[C]R,w,C=nil,16,z(-3503)J=g[C]C=0 g=J(C,w,j,s)C,s=z(-3467),-8 k[W]=g j,W=.5,z(-3563)k=B[f]g=a[C]w,C=3,z(-3503)J=g[C]C=0 g=J(C,w,j,s)k[W]=g j=255 k=B[f]C,w=z(-3524),230 g=a[C]W,C=z(-3629),z(-3589)J=g[C]C=200 g=J(C,w,j)J=z(-3494)k[W]=g W=a[J]J=z(-3503)k=W[J]g=B[f]J=z(-3552)W=k(J,g)C=z(-3514)g=a[C]C=z(-3503)J=g[C]w,k,C=0,z(-3522),1 g=J(C,w)J=m()W[k]=g g,k=z(-3663),7519290<6740744 B[J]=k W=B[U]k=W[g]g=x(10367977,{J,p[2],f,U,y})U=G(U)W=z(-3634)W=k[W]J=G(J)y=G(y)f=G(f)W=W(k,g)k,W=a[z(-3495)],{}end end else if k>13547877 then if k<13620330 then k,w=s,j k=j and 4158996 or 16135513 elseif k<13750383 then P,f=o(F,P)k=P and 8871594 or 3296391 else W={}Q=G(Q)k=a[z(-3477)]end else if 13368994>k then k=W and 6471115 or 13811321 elseif k<13467409 then Q,k=nil,766324 elseif k<13530774 then k,R,y=nil,z(-3610),z(-3547)Q=a[R]R=z(-3555)W=Q[R]Q,R=k,W W=B[p[1]]k=W[y]y=k F=not y W,k=F,F and 5660091 or 11620561 else W=B[p[3]]o=z(-3481)k=W[o]k=k and 16053195 or 4693450 end end end else if k>14340978 then if 14535106>k then if 14350824>k then k=z(-3501)k=j[k]k=k(j)k=14125020 elseif 14388481>k then s=z(-3547)j=f[s]s=z(-3645)w=j[s]s,j=z(-3645),z(-3563)C=w[j]j=y[s]s=z(-3563)w=j[s]g=C-w C=z(-3641)k=g[C]g=k k=g<R k=k and 12560684 or 6510713 elseif 14443833>k then q=z(-3524)r=a[q]X,q,S=80,z(-3589),60 K=r[q]q,k=255,4171096 r=K(q,S,X)T=r else T,i=z(-3563),z(-3563)O=C[T]k=13551216 T=y[i]h=O-T O=z(-3641)l=h[O]j=l end else if 14685784>k then k=5010576<4015244 W={k}k=a[z(-3573)]elseif 14770556>k then F=W k=B[p[2]]U=z(-3592)o=B[p[1]]P=o[U]W=k(R,P)P=W W,k=F,F and 12786789 or 3478410 else o=z(-3524)P=a[o]o=z(-3589)F=P[o]U,o,k,f=230,200,10463700,255 P=F(o,U,f)W=P end end else if 14111954>k then if 13949701>k then k,j=6079827,z(-3605)w=J[j]j=0 C=w>j g=C elseif 14041091>k then J,C=k,z(-3547)g=o[C]k,f=g and 2905291 or 8055164,g elseif k<14082628 then P=B[p[1]]y,k=P,Q R,F=k,k k,Q=P and 8222536 or 6128533,W else j,w,C=z(-3471),z(-3610),U W=a[w]w=z(-3657)k=W[w]W=k(C)w=W W=a[j]l,O,j=z(-3610),z(-3610),z(-3503)k=W[j]s=a[l]l=z(-3528)j=s[l]s=j(w)h=a[O]O,j=z(-3530),0 l=h[O]h={l(w)}W=k(s,j,H(h))s,j=14,W W,l=30,s s,k=-4,15377062 h=s s=0 O=s>h s=W-h end else if 14191660>k then w,k,C,j=nil,3472842,nil,nil elseif k<14295036 then o=m()R,k,F,P=W,nil,nil,nil U=m()y=nil B[o]=k B[U]=y y=m()B[y]=F F=m()B[F]=P J=z(-3615)f=Z(274773,{o,y,Q,F})P=z(-3508)k=R[P]P=z(-3634)P=k[P]P=P(k,f)f=Z(4949835,{U})P=z(-3531)k=R[P]P=z(-3634)P,W=k[P],{}P=P(k,f)f=z(-3604)P=a[f]f=z(-3621)f=P[f]f=f(P,J)P=z(-3531)k=f[P]f=e(1857823,{U,o,y,Q,F})U=G(U)F=G(F)P=z(-3634)P=k[P]y=G(y)o=G(o)R=nil P=P(k,f)Q=G(Q)k=a[z(-3584)]else f,k=nil,1473367 end end end end else if k<15987787 then if k>15336371 then if 15794351>k then if k<15445992 then T,s=not O,s+h W=s<=l W=T and W T=s>=l T=O and T W=T or W T=12203267 k=W and T W=8319694 k=k or W elseif k<15617966 then F=B[Q]U,P=z(-3526),z(-3637)y=F[P]o=a[U]U=z(-3637)P=o[U]o=z(-3649)F=P[o]R=y==F W,k=R,13320180 elseif k<15755407 then k,O=6659117,z(-3611)h=B[p[3]]l=h[O]s=w<=l j=s else Q,W,R=z(-3544),z(-3604),z(-3621)k=a[W]R=k[R]W={R(k,Q)}W,k={H(W)},a[z(-3562)]end else if 15807833>k then J,k=F,2625610 elseif 15869574>k then Q=B[p[1]]k,W=Q and 16623804 or 363092,Q else P=z(-3529)F=a[P]P=F(Q)F=z(-3494)y=P==F W,k=y,28775 end end else if k<15153177 then if 14845913>k then J,k=nil,16616856 elseif k<14943996 then y,k=P,o k=9741004 elseif k<15035932 then o=z(-3610)W=a[o]o,g,C=z(-3491),z(-3578),z(-3606)k=W[o]J=B[p[3]]f=J[g]o,J=0,16 U=f-J W=k(o,U)o,f=W,z(-3484)U=y[f]g=F[C]J=g*o o,k=nil,z(-3484)f=J*Q W=U+f y[k]=W k=12257968 else W,k=F,P k=F and 10463700 or 14777589 end else if 15238885>k then l,U,W=25,8344610<=1090506,z(-3604)k=a[W]y,W,i,Q=z(-3638),z(-3621),32,D W,T,P,R=k[W],z(-3578),z(-3656),z(-3487)W=W(k,R)h=z(-3481)R=m()O=4988245>12744810 B[R]=W r,C,F,W=12066269<=7346421,3071949<2064130,z(-3647),z(-3604)k=a[W]W,K=z(-3621),z(-3625)W,w=k[W],z(-3513)W=W(k,y)y=m()B[y]=W W=z(-3604)o=m()k=a[W]f,g,W=z(-3580),z(-3574),z(-3621)W=k[W]W=W(k,F)F=m()B[F]=W J=12598900>13245195 W=B[R]k=W[P]j=14 P=m()B[P]=k k,W=z(-3500),z(-3502)B[o]=k s=z(-3611)k={[W]=U,[f]=J,[g]=C,[w]=j;[s]=l;[h]=O,[T]=i,[K]=r}f=m()U=m()B[U]=k J=m()k=N(1386645,{P})B[f]=k W=z(-3496)C=Z(7227743,{f,o,J;F,U,P,R,y})k=E(16627827,{})B[J]=k k=a[W]w={k(C)}W=w[1]C=W k,g=not C,w[2]k=k and 16509205 or 5074531 elseif 15270396>k then R,Q,k=nil,nil,1737925 else F=z(-3637)y=Q[F]U=z(-3526)o=a[U]U,k=z(-3637),9212756 P=o[U]o=z(-3649)F=P[o]R=y==F W=R end end end else if k<16420146 then if k>16213307 then if 16259396>k then J,g=y,k k=y and 15798898 or 2625610 elseif 16326140>k then C=z(-3547)g=U[C]f,J=g,k k=g and 10155954 or 9878996 else o,k,U=nil,7501053,nil end else if k<16084133 then o=B[p[3]]k,U=z(-3560),z(-3578)W=o[U]F[k]=W U=z(-3606)o=F[U]U=z(-3641)W=o[U]o=0 k=W>o k=k and 14998168 or 12257968 elseif 16125292>k then k=B[y]W={k}k=a[z(-3474)]elseif 16161561>k then l=z(-3610)s=a[l]l,k=z(-3555),4158996 j=s[l]w=j else k=W and 1428914 or 5527010 end end else if 16589151>k then if 16488501>k then y=B[Q]W,k=y,14258300 elseif k<16533624 then W,w=z(-3651),z(-3571)k=a[W]W=k(w,g)k=5074531 elseif k<16559745 then O,l=z(-3547),z(-3494)s=a[l]l=z(-3503)k=s[l]l=z(-3519)h=g[O]s=k(l,h)k,j,l=z(-3658),s,z(-3466)j[k]=l k=9987097 else J,o=z(-3622),P f=a[J]J,C=z(-3567),z(-3622)k=f[J]g=a[C]C,w=z(-3490),z(-3658)J=g[C]C=U[w]g=J(C)J=z(-3536)f=k(g,J)k=f and 11478919 or 16372495 end else if k<16620330 then U,k,f=nil,13689445,nil elseif k<16625815 then R=k F=B[p[1]]P=z(-3521)y=F[P]Q,k=y,y and 8400988 or 10408816 else R=D[2]Q=m()B[Q]=D[1]k,W=R and 14258300 or 16467798,R end end end end end end end end k=#d return H(W)end,{},function(a,z)local H=y(z)local D=function(D,p,d,u,W,B)return k(a,{D;p;d,u;W,B},z,H)end return D end,function(a,z)local H=y(z)local D=function(...)return k(a,{...},z,H)end return D end,0,function(a,z)local H=y(z)local D=function(D,p,d,u,W,B,Q)return k(a,{D;p;d,u,W,B;Q},z,H)end return D end,function(a,z)local H=y(z)local D=function(D,p,d,u)return k(a,{D;p;d;u},z,H)end return D end,function(a,z)local H=y(z)local D=function(D,p)return k(a,{D,p},z,H)end return D end,function(a,z)local H=y(z)local D=function(D,p,d,u,W)return k(a,{D;p,d;u,W},z,H)end return D end,function(a)local z,k=1,a[1]while k do Q[k],z=Q[k]-1,1+z if Q[k]==0 then Q[k],B[k]=nil,nil end k=a[z]end end,function(a,z)local H=y(z)local D=function(D,p,d)return k(a,{D,p;d},z,H)end return D end,function(a)for z=1,#a,1 do Q[a[z]]=Q[a[z]]+1 end if D then local k=D(true)local H=d(k)H[z(-3597)],H[z(-3577)],H[z(-3631)]=a,F,function()return 2787185 end return k else return p({},{[z(-3577)]=F;[z(-3597)]=a;[z(-3631)]=function()return 2787185 end})end end return(P(15232657,{}))(H(W))end)(unpack or table[z(-3588)],newproxy,getmetatable,setmetatable,{...},select,getfenv and getfenv()or _ENV)end)(...)
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local TweenService = game:GetService("TweenService")
+local LocalPlayer = Players.LocalPlayer
+
+local ASSET_ID = "81665803044297"
+
+local Settings = {
+    AutoEscapePass = false,
+    AutoFollow = false,
+    HitboxEnabled = false,
+    HitboxSize = 14,
+    HitboxRange = 25,
+    SpeedEnabled = false,
+    SpeedValue = 32,
+    ESP = false
+}
+
+local function GetGuiParent()
+    if type(gethui) == "function" then
+        local ok, res = pcall(gethui)
+        if ok and typeof(res) == "Instance" then
+            return res
+        end
+    end
+    local okCore, core = pcall(function() return game:GetService("CoreGui") end)
+    if okCore and core then
+        local okTest = pcall(function()
+            local test = Instance.new("Frame")
+            test.Parent = core
+            test:Destroy()
+        end)
+        if okTest then return core end
+    end
+    return LocalPlayer:WaitForChild("PlayerGui")
+end
+
+local function MakeDraggable(frame, handle)
+    handle = handle or frame
+    local dragging, dragInput, dragStart, startPos
+    handle.InputBegan:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+            dragging = true
+            dragStart = input.Position
+            startPos = frame.Position
+            input.Changed:Connect(function()
+                if input.UserInputState == Enum.UserInputState.End then
+                    dragging = false
+                end
+            end)
+        end
+    end)
+    handle.InputChanged:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+            dragInput = input
+        end
+    end)
+    game:GetService("UserInputService").InputChanged:Connect(function(input)
+        if input == dragInput and dragging then
+            local delta = input.Position - dragStart
+            frame.Position = UDim2.new(
+                startPos.X.Scale, startPos.X.Offset + delta.X,
+                startPos.Y.Scale, startPos.Y.Offset + delta.Y
+            )
+        end
+    end)
+end
+
+local okMain, errMain = pcall(function()
+    local GuiParent = GetGuiParent()
+    local old = GuiParent:FindFirstChild("TimebombWinterGui")
+    if old then old:Destroy() end
+
+    local ScreenGui = Instance.new("ScreenGui")
+    ScreenGui.Name = "TimebombWinterGui"
+    ScreenGui.ResetOnSpawn = false
+    ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+    ScreenGui.DisplayOrder = 100
+    ScreenGui.Parent = GuiParent
+
+    local ToggleGuiBtn = Instance.new("ImageButton")
+    ToggleGuiBtn.Size = UDim2.new(0, 48, 0, 48)
+    ToggleGuiBtn.Position = UDim2.new(0.02, 0, 0.2, 0)
+    ToggleGuiBtn.BackgroundColor3 = Color3.fromRGB(20, 45, 75)
+    ToggleGuiBtn.BackgroundTransparency = 0 -- اجعلها 1 إذا كانت الصورة مفرغة وتريد إخفاء الخلفية
+    ToggleGuiBtn.Image = "rbxthumb://type=Asset&id=" .. ASSET_ID .. "&w=150&h=150"
+    ToggleGuiBtn.ImageColor3 = Color3.new(1, 1, 1)
+    ToggleGuiBtn.ImageTransparency = 0
+    ToggleGuiBtn.ScaleType = Enum.ScaleType.Fit
+    ToggleGuiBtn.ZIndex = 10
+    ToggleGuiBtn.Active = true
+    ToggleGuiBtn.Parent = ScreenGui
+
+    task.delay(2, function()
+        if ToggleGuiBtn and ToggleGuiBtn.Parent and not ToggleGuiBtn.IsLoaded then
+            ToggleGuiBtn.Image = "rbxassetid://" .. ASSET_ID
+        end
+    end)
+
+    Instance.new("UICorner", ToggleGuiBtn).CornerRadius = UDim.new(1, 0)
+    local ToggleBtnStroke = Instance.new("UIStroke", ToggleGuiBtn)
+    ToggleBtnStroke.Color = Color3.fromRGB(130, 215, 255)
+    ToggleBtnStroke.Thickness = 2
+
+    local MainFrame = Instance.new("Frame")
+    MainFrame.Size = UDim2.new(0, 275, 0, 392)
+    MainFrame.Position = UDim2.new(0.08, 0, 0.2, 0)
+    MainFrame.BackgroundColor3 = Color3.fromRGB(16, 30, 48)
+    MainFrame.BorderSizePixel = 0
+    MainFrame.Active = true
+    MainFrame.ClipsDescendants = true
+    MainFrame.Visible = true
+    MainFrame.Parent = ScreenGui
+
+    Instance.new("UICorner", MainFrame).CornerRadius = UDim.new(0, 14)
+    local MainStroke = Instance.new("UIStroke", MainFrame)
+    MainStroke.Color = Color3.fromRGB(120, 210, 255)
+    MainStroke.Thickness = 2
+
+    local MainGradient = Instance.new("UIGradient", MainFrame)
+    MainGradient.Color = ColorSequence.new({
+        ColorSequenceKeypoint.new(0, Color3.fromRGB(22, 46, 74)),
+        ColorSequenceKeypoint.new(1, Color3.fromRGB(12, 22, 36))
+    })
+    MainGradient.Rotation = 45
+
+    local TitleBar = Instance.new("Frame", MainFrame)
+    TitleBar.Size = UDim2.new(1, 0, 0, 42)
+    TitleBar.BackgroundColor3 = Color3.fromRGB(28, 65, 105)
+    TitleBar.BorderSizePixel = 0
+    Instance.new("UICorner", TitleBar).CornerRadius = UDim.new(0, 14)
+
+    local Title = Instance.new("TextLabel", TitleBar)
+    Title.Size = UDim2.new(1, -45, 1, 0)
+    Title.Position = UDim2.new(0, 38, 0, 0)
+    Title.BackgroundTransparency = 1
+    Title.Text = "❄️ 3RB LIFE - Time bomb V3"
+    Title.TextColor3 = Color3.fromRGB(230, 248, 255)
+    Title.Font = Enum.Font.GothamBold
+    Title.TextSize = 14
+    Title.TextXAlignment = Enum.TextXAlignment.Right
+
+    local CloseBtn = Instance.new("TextButton", TitleBar)
+    CloseBtn.Size = UDim2.new(0, 28, 0, 28)
+    CloseBtn.Position = UDim2.new(0, 8, 0.5, -14)
+    CloseBtn.BackgroundColor3 = Color3.fromRGB(40, 90, 140)
+    CloseBtn.Text = "–"
+    CloseBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+    CloseBtn.Font = Enum.Font.GothamBold
+    CloseBtn.TextSize = 18
+    Instance.new("UICorner", CloseBtn).CornerRadius = UDim.new(0, 8)
+
+    MakeDraggable(ToggleGuiBtn)
+    MakeDraggable(MainFrame, TitleBar)
+
+    local isOpen = true
+    local function ToggleUI()
+        isOpen = not isOpen
+        MainFrame.Visible = isOpen
+    end
+    ToggleGuiBtn.MouseButton1Click:Connect(ToggleUI)
+    CloseBtn.MouseButton1Click:Connect(ToggleUI)
+
+    local function CreateToggle(text, yPos, callback)
+        local Row = Instance.new("Frame", MainFrame)
+        Row.Size = UDim2.new(0.9, 0, 0, 38)
+        Row.Position = UDim2.new(0.05, 0, 0, yPos)
+        Row.BackgroundColor3 = Color3.fromRGB(24, 46, 72)
+        Row.BorderSizePixel = 0
+        Instance.new("UICorner", Row).CornerRadius = UDim.new(0, 10)
+        local RowStroke = Instance.new("UIStroke", Row)
+        RowStroke.Color = Color3.fromRGB(65, 130, 180)
+        RowStroke.Thickness = 1
+
+        local Label = Instance.new("TextLabel", Row)
+        Label.Size = UDim2.new(0.72, 0, 1, 0)
+        Label.Position = UDim2.new(0.24, 0, 0, 0)
+        Label.BackgroundTransparency = 1
+        Label.Text = text
+        Label.TextColor3 = Color3.fromRGB(225, 245, 255)
+        Label.Font = Enum.Font.GothamSemibold
+        Label.TextSize = 12.5
+        Label.TextXAlignment = Enum.TextXAlignment.Right
+
+        local SwitchBg = Instance.new("TextButton", Row)
+        SwitchBg.Size = UDim2.new(0, 44, 0, 22)
+        SwitchBg.Position = UDim2.new(0, 10, 0.5, -11)
+        SwitchBg.BackgroundColor3 = Color3.fromRGB(45, 70, 95)
+        SwitchBg.Text = ""
+        SwitchBg.AutoButtonColor = false
+        Instance.new("UICorner", SwitchBg).CornerRadius = UDim.new(1, 0)
+
+        local Knob = Instance.new("Frame", SwitchBg)
+        Knob.Size = UDim2.new(0, 16, 0, 16)
+        Knob.Position = UDim2.new(0, 3, 0.5, -8)
+        Knob.BackgroundColor3 = Color3.fromRGB(200, 230, 255)
+        Instance.new("UICorner", Knob).CornerRadius = UDim.new(1, 0)
+
+        local toggled = false
+        SwitchBg.MouseButton1Click:Connect(function()
+            toggled = not toggled
+            local targetPos = toggled and UDim2.new(1, -19, 0.5, -8) or UDim2.new(0, 3, 0.5, -8)
+            local targetBg = toggled and Color3.fromRGB(56, 189, 248) or Color3.fromRGB(45, 70, 95)
+            local targetKnob = toggled and Color3.fromRGB(255, 255, 255) or Color3.fromRGB(200, 230, 255)
+            TweenService:Create(Knob, TweenInfo.new(0.2, Enum.EasingStyle.Quad), {Position = targetPos, BackgroundColor3 = targetKnob}):Play()
+            TweenService:Create(SwitchBg, TweenInfo.new(0.2, Enum.EasingStyle.Quad), {BackgroundColor3 = targetBg}):Play()
+            callback(toggled)
+        end)
+    end
+
+    local function CreateSpeedControl(yPos)
+        local Row = Instance.new("Frame", MainFrame)
+        Row.Size = UDim2.new(0.9, 0, 0, 40)
+        Row.Position = UDim2.new(0.05, 0, 0, yPos)
+        Row.BackgroundColor3 = Color3.fromRGB(20, 40, 65)
+        Row.BorderSizePixel = 0
+        Instance.new("UICorner", Row).CornerRadius = UDim.new(0, 10)
+        local RowStroke = Instance.new("UIStroke", Row)
+        RowStroke.Color = Color3.fromRGB(90, 175, 235)
+        RowStroke.Thickness = 1
+
+        local MinusBtn = Instance.new("TextButton", Row)
+        MinusBtn.Size = UDim2.new(0, 32, 0, 28)
+        MinusBtn.Position = UDim2.new(0, 10, 0.5, -14)
+        MinusBtn.BackgroundColor3 = Color3.fromRGB(35, 85, 130)
+        MinusBtn.Text = "-"
+        MinusBtn.TextColor3 = Color3.new(1, 1, 1)
+        MinusBtn.Font = Enum.Font.GothamBold
+        MinusBtn.TextSize = 18
+        Instance.new("UICorner", MinusBtn).CornerRadius = UDim.new(0, 8)
+
+        local SpeedNum = Instance.new("TextLabel", Row)
+        SpeedNum.Size = UDim2.new(0, 48, 0, 28)
+        SpeedNum.Position = UDim2.new(0, 46, 0.5, -14)
+        SpeedNum.BackgroundColor3 = Color3.fromRGB(14, 28, 46)
+        SpeedNum.Text = tostring(Settings.SpeedValue)
+        SpeedNum.TextColor3 = Color3.fromRGB(100, 220, 255)
+        SpeedNum.Font = Enum.Font.GothamBold
+        SpeedNum.TextSize = 14
+        Instance.new("UICorner", SpeedNum).CornerRadius = UDim.new(0, 8)
+
+        local PlusBtn = Instance.new("TextButton", Row)
+        PlusBtn.Size = UDim2.new(0, 32, 0, 28)
+        PlusBtn.Position = UDim2.new(0, 98, 0.5, -14)
+        PlusBtn.BackgroundColor3 = Color3.fromRGB(35, 85, 130)
+        PlusBtn.Text = "+"
+        PlusBtn.TextColor3 = Color3.new(1, 1, 1)
+        PlusBtn.Font = Enum.Font.GothamBold
+        PlusBtn.TextSize = 18
+        Instance.new("UICorner", PlusBtn).CornerRadius = UDim.new(0, 8)
+
+        local TitleLbl = Instance.new("TextLabel", Row)
+        TitleLbl.Size = UDim2.new(0.45, 0, 1, 0)
+        TitleLbl.Position = UDim2.new(0.51, 0, 0, 0)
+        TitleLbl.BackgroundTransparency = 1
+        TitleLbl.Text = "رقم السرعة"
+        TitleLbl.TextColor3 = Color3.fromRGB(225, 245, 255)
+        TitleLbl.Font = Enum.Font.GothamSemibold
+        TitleLbl.TextSize = 12.5
+        TitleLbl.TextXAlignment = Enum.TextXAlignment.Right
+
+        MinusBtn.MouseButton1Click:Connect(function()
+            Settings.SpeedValue = math.max(16, Settings.SpeedValue - 4)
+            SpeedNum.Text = tostring(Settings.SpeedValue)
+        end)
+        PlusBtn.MouseButton1Click:Connect(function()
+            Settings.SpeedValue = math.min(120, Settings.SpeedValue + 4)
+            SpeedNum.Text = tostring(Settings.SpeedValue)
+        end)
+    end
+
+    local function CreateActionButton(text, yPos, callback)
+        local Btn = Instance.new("TextButton", MainFrame)
+        Btn.Size = UDim2.new(0.9, 0, 0, 38)
+        Btn.Position = UDim2.new(0.05, 0, 0, yPos)
+        Btn.BackgroundColor3 = Color3.fromRGB(35, 115, 175)
+        Btn.Text = text
+        Btn.TextColor3 = Color3.fromRGB(255, 255, 255)
+        Btn.Font = Enum.Font.GothamBold
+        Btn.TextSize = 13
+        Instance.new("UICorner", Btn).CornerRadius = UDim.new(0, 10)
+        local BtnStroke = Instance.new("UIStroke", Btn)
+        BtnStroke.Color = Color3.fromRGB(140, 220, 255)
+        BtnStroke.Thickness = 1.2
+
+        Btn.MouseButton1Click:Connect(function()
+            TweenService:Create(Btn, TweenInfo.new(0.1), {BackgroundColor3 = Color3.fromRGB(80, 180, 245)}):Play()
+            task.wait(0.1)
+            TweenService:Create(Btn, TweenInfo.new(0.1), {BackgroundColor3 = Color3.fromRGB(35, 115, 175)}):Play()
+            callback()
+        end)
+    end
+
+    local function HasBomb(character, backpack)
+        if not character then return false end
+        for _, item in ipairs(character:GetChildren()) do
+            if string.find(string.lower(item.Name), "bomb") then return true end
+        end
+        if backpack then
+            for _, item in ipairs(backpack:GetChildren()) do
+                if string.find(string.lower(item.Name), "bomb") then return true end
+            end
+        end
+        return false
+    end
+
+    local function GetNearestPlayer()
+        local nearest, dist = nil, math.huge
+        local myChar = LocalPlayer.Character
+        if not myChar or not myChar:FindFirstChild("HumanoidRootPart") then return nil, math.huge end
+        for _, plr in ipairs(Players:GetPlayers()) do
+            if plr ~= LocalPlayer and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart") then
+                local hum = plr.Character:FindFirstChild("Humanoid")
+                if hum and hum.Health > 0 then
+                    local d = (plr.Character.HumanoidRootPart.Position - myChar.HumanoidRootPart.Position).Magnitude
+                    if d < dist then dist = d; nearest = plr end
+                end
+            end
+        end
+        return nearest, dist
+    end
+
+    local function GetSafeArenaEscapeSpot(myChar, myHRP, enemyHRP)
+        local params = RaycastParams.new()
+        params.FilterDescendantsInstances = {myChar}
+        params.FilterType = Enum.RaycastFilterType.Exclude
+        local bestPos, maxEnemyDist = nil, -1
+        for angle = 0, 345, 15 do
+            local rad = math.rad(angle)
+            local dir = Vector3.new(math.cos(rad), 0, math.sin(rad))
+            for step = 30, 14, -4 do
+                local wallCheck = workspace:Raycast(myHRP.Position, dir * (step + 3), params)
+                if not wallCheck then
+                    local testPos = myHRP.Position + (dir * step)
+                    local floorCheck = workspace:Raycast(testPos + Vector3.new(0, 6, 0), Vector3.new(0, -16, 0), params)
+                    if floorCheck and floorCheck.Instance and floorCheck.Instance.CanCollide then
+                        local safeSpot = floorCheck.Position + Vector3.new(0, 3.2, 0)
+                        local dEnemy = (safeSpot - enemyHRP.Position).Magnitude
+                        if dEnemy > maxEnemyDist then maxEnemyDist = dEnemy; bestPos = safeSpot end
+                        break
+                    end
+                end
+            end
+        end
+        return bestPos
+    end
+
+    local lastEscapeTime = 0
+    CreateToggle("هروب (انتقال) + تمرير تلقائي", 52, function(state) Settings.AutoEscapePass = state end)
+    CreateToggle("ملاحقة ذكية (تفادي الحواجز)", 98, function(state) Settings.AutoFollow = state end)
+    CreateToggle("توسيع الهيت بوكس الذكي", 144, function(state) Settings.HitboxEnabled = state end)
+    CreateToggle("تفعيل السرعة", 190, function(state) Settings.SpeedEnabled = state end)
+    CreateSpeedControl(236)
+    CreateToggle("كشف اللاعبين والقنبلة (ESP)", 284, function(state) Settings.ESP = state end)
+    CreateActionButton("❄️ انتقال فوري خلف أقرب خصم", 336, function()
+        local target = GetNearestPlayer()
+        local myChar = LocalPlayer.Character
+        if target and target.Character and myChar and myChar:FindFirstChild("HumanoidRootPart") then
+            myChar.HumanoidRootPart.CFrame = target.Character.HumanoidRootPart.CFrame * CFrame.new(0, 0, 2)
+        end
+    end)
+
+    RunService.Heartbeat:Connect(function(dt)
+        local myChar = LocalPlayer.Character
+        local myHRP = myChar and myChar:FindFirstChild("HumanoidRootPart")
+        local myHum = myChar and myChar:FindFirstChild("Humanoid")
+        local iHaveBomb = HasBomb(myChar, LocalPlayer.Backpack)
+
+        if myHum and myHRP then
+            if Settings.SpeedEnabled then
+                myHum.WalkSpeed = Settings.SpeedValue
+                if myHum.MoveDirection.Magnitude > 0 then
+                    local extraSpeed = math.max(0, Settings.SpeedValue - 16)
+                    myHRP.CFrame = myHRP.CFrame + (myHum.MoveDirection * extraSpeed * dt)
+                end
+            else
+                myHum.WalkSpeed = 16
+            end
+        end
+
+        if Settings.AutoEscapePass and myHRP and myHum then
+            local target, dist = GetNearestPlayer()
+            if target and target.Character and target.Character:FindFirstChild("HumanoidRootPart") then
+                local targetHRP = target.Character.HumanoidRootPart
+                if iHaveBomb then
+                    myHRP.CFrame = targetHRP.CFrame * CFrame.new(0, 0, 1.2)
+                else
+                    local enemyHasBomb = HasBomb(target.Character, target:FindFirstChild("Backpack"))
+                    if enemyHasBomb and dist < 22 and (tick() - lastEscapeTime) > 0.35 then
+                        local safePos = GetSafeArenaEscapeSpot(myChar, myHRP, targetHRP)
+                        if safePos then
+                            lastEscapeTime = tick()
+                            myHRP.CFrame = CFrame.new(safePos, Vector3.new(targetHRP.Position.X, safePos.Y, targetHRP.Position.Z))
+                        end
+                    end
+                end
+            end
+        end
+
+        if Settings.AutoFollow and iHaveBomb and myHRP and myHum then
+            local target = GetNearestPlayer()
+            if target and target.Character and target.Character:FindFirstChild("HumanoidRootPart") then
+                local targetPos = target.Character.HumanoidRootPart.Position
+                local flatDir = Vector3.new(targetPos.X - myHRP.Position.X, 0, targetPos.Z - myHRP.Position.Z)
+                if flatDir.Magnitude > 0.5 then
+                    local moveDir = flatDir.Unit
+                    local rayParams = RaycastParams.new()
+                    rayParams.FilterDescendantsInstances = {myChar, target.Character}
+                    rayParams.FilterType = Enum.RaycastFilterType.Exclude
+                    local lowObstacle = workspace:Raycast(myHRP.Position - Vector3.new(0, 1.5, 0), moveDir * 4.5, rayParams)
+                    local highWall = workspace:Raycast(myHRP.Position + Vector3.new(0, 2.5, 0), moveDir * 4.5, rayParams)
+                    if lowObstacle and not highWall then
+                        myHum.Jump = true
+                        myHum:MoveTo(targetPos)
+                    elseif lowObstacle and highWall then
+                        local sideDir = Vector3.new(-moveDir.Z, 0, moveDir.X)
+                        myHum:MoveTo(myHRP.Position + (sideDir * 8))
+                    else
+                        myHum:MoveTo(targetPos)
+                    end
+                end
+            end
+        end
+
+        for _, plr in ipairs(Players:GetPlayers()) do
+            if plr ~= LocalPlayer and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart") then
+                local hrp = plr.Character.HumanoidRootPart
+                local distance = myHRP and (hrp.Position - myHRP.Position).Magnitude or math.huge
+                if Settings.HitboxEnabled and distance <= Settings.HitboxRange then
+                    hrp.Size = Vector3.new(Settings.HitboxSize, Settings.HitboxSize, Settings.HitboxSize)
+                    hrp.Transparency = 0.7
+                    hrp.CanCollide = false
+                else
+                    hrp.Size = Vector3.new(2, 2, 1)
+                    hrp.Transparency = 1
+                end
+                local hl = plr.Character:FindFirstChild("BombESP")
+                if Settings.ESP then
+                    if not hl then
+                        hl = Instance.new("Highlight", plr.Character)
+                        hl.Name = "BombESP"
+                    end
+                    local targetHasBomb = HasBomb(plr.Character, nil)
+                    hl.FillColor = targetHasBomb and Color3.fromRGB(255, 60, 80) or Color3.fromRGB(80, 210, 255)
+                elseif hl then
+                    hl:Destroy()
+                end
+            end
+        end
+    end)
+end)
+
+if not okMain then
+    warn("TimebombWinterGui Error:", errMain)
+end
